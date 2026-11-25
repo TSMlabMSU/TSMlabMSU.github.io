@@ -9,6 +9,7 @@ nav:
   - { key: "home", label: "Home", href: "/" }
   - { key: "team", label: "Team", href: "/team" }
   - { key: "research", label: "Research", href: "/research" }
+  - { key: "teaching", label: "Teaching", href: "/teaching" }
   - { key: "publications", label: "Publications", href: "/publications" }
   - { key: "data", label: "Data", menuLabel: "Data & Code", href: "/data" }
   - { key: "news", label: "News", href: "/news" }
