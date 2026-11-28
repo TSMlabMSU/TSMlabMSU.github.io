@@ -33,7 +33,6 @@ const rendered = await Promise.all(
 <BaseLayout active="research" title="Research — TSM Lab @ MSU">
     <main id="main">
       <section class="pad" style="max-width:820px;margin:0 auto;padding:72px 64px 24px;">
-        <div style="display:flex;align-items:center;gap:14px;font-family:var(--mono);font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--muted);margin-bottom:18px;"><span aria-hidden="true" style="width:26px;height:1px;background:var(--accent);flex:none;"></span><span>Research</span></div>
         <h1 class="h1" style="font-family:var(--serif);font-weight:600;font-size:clamp(2.2rem,1.6rem+2.2vw,3rem);line-height:1.05;letter-spacing:-.6px;margin:0;">{lab.pages.research.heading}</h1>
         {lab.pages.research.intro.map((para: string, i: number) => (
           <p style={`font-size:clamp(1rem,.95rem+.4vw,1.15rem);line-height:1.6;color:var(--ink2);max-width:62ch;margin:${i === 0 ? '20px' : '14px'} 0 0;`}>{para}</p>
