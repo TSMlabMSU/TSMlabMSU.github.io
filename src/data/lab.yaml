@@ -30,7 +30,7 @@ pages:
       alt: "TSM Lab group photo at the 2019 APS-DFD Annual Meeting."
       caption: "Photo at the 2019 APS-DFD Annual Meeting. From left to right: Timur Aminov, Prof. Mostafa Aghaei Jouybari, Prof. Giles Brereton (Collaborator), Dr. Sai Chaitanya Mangavelli, Dr. Saurabh Pargal, Dr. Guangchen Shen, and Prof. Junlin Yuan (Director)."
   teaching:
-    lede: "Courses and student teams Prof. Yuan leads or advises beyond the lab's research."
+    lede: "Courses Prof. Yuan teaches at MSU, and her work with students beyond the classroom."
   publications:
     lede: "Peer-reviewed journal articles and selected conference papers, newest first."
   news:
@@ -42,18 +42,33 @@ pages:
     joinUs:
       heading: "We’re looking for curious people to take on turbulence."
       body: "We are always looking for motivated graduate and undergraduate students to join our team and tackle the fundamental and applied problems of turbulence. Prospective students are encouraged to contact Prof. Yuan via email with their curriculum vitae."
-# TEACHING (Teaching page) — newest first; `link` is a real URL only.
+# TEACHING (Teaching page). Courses from the owner's registry, graduate first, then undergraduate; programs and student teams newest first. `link` is a real URL only.
 teaching:
-  - title: "VIP TOKEN Lab"
-    term: "From Spring 2027"
-    role: "Team advisor, with Dr. Tianyi Kou-Herrema (lead) and Jonathan Barber"
-    summary: "A Vertically Integrated Projects team at MSU. Undergraduates from any major study how people learn about AI, with training in research ethics, mixed methods, data handling and Python."
-    link: "https://msu-cmse-courses.github.io/VIP_website/token/"
-  - title: "Spartan Agentic AI Studio"
-    term: "2026–2027"
-    role: "PI, with co-PIs Dr. Tianyi Kou-Herrema and Jonathan Barber"
-    summary: "A free, non-credit course where MSU undergraduates from any major learn to design, direct and check teams of AI agents, then build one for a project of their own. Funded by MSU's AI Ready Spartans grant; open in D2L since November 2026."
-    link: "https://agentic-spartans.github.io"
+  courses:
+    - title: "ME 830 Graduate Fluid Mechanics I"
+      level: "Graduate"
+      terms: "Every fall, 2019–2026, in person and online"
+    - title: "ME 840 Computational Fluid Dynamics and Heat Transfer"
+      level: "Graduate"
+      terms: "Spring 2018"
+    - title: "ME 433 Introduction to CFD and Heat Transfer"
+      level: "Undergraduate"
+      terms: "Spring 2018, 2023–2026; next Spring 2027"
+    - title: "ME 332 Undergraduate Fluid Mechanics"
+      level: "Undergraduate"
+      terms: "Fall 2016 – Spring 2022 (six terms)"
+    - title: "ME 417 Design of Alternative Energy Systems"
+      level: "Undergraduate"
+      terms: "Spring 2021"
+  programs:
+    - title: "TOKEN Lab"
+      kind: "Vertically Integrated Projects (VIP) team"
+      term: "From Spring 2027"
+      link: "https://msu-cmse-courses.github.io/VIP_website/token/"
+    - title: "Spartan Agentic AI Studio"
+      kind: "Non-credit course"
+      term: "2026–2027"
+      link: "https://agentic-spartans.github.io"
 # FOCUS phenomena (Home "What we do") — wall-bounded turbulent flows characterized by these. Kept SEPARATE from applications.
 focusPhenomena:
   - "Pressure gradients"
