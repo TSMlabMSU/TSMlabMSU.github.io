@@ -40,6 +40,33 @@ pages:
     joinUs:
       heading: "We’re looking for curious people to take on turbulence."
       body: "We are always looking for motivated graduate and undergraduate students to join our team and tackle the fundamental and applied problems of turbulence. Prospective students are encouraged to contact Prof. Yuan via email with their curriculum vitae."
+# TEACHING (Teaching page). Courses from the owner's registry, graduate first, then undergraduate; programs and student teams newest first. `link` is a real URL only.
+teaching:
+  courses:
+    - title: "ME 830 Graduate Fluid Mechanics I"
+      level: "Graduate"
+      terms: "Every fall, 2019–2026, in person and online"
+    - title: "ME 840 Computational Fluid Dynamics and Heat Transfer"
+      level: "Graduate"
+      terms: "Spring 2018"
+    - title: "ME 433 Introduction to CFD and Heat Transfer"
+      level: "Undergraduate"
+      terms: "Spring 2018, 2023–2026; next Spring 2027"
+    - title: "ME 332 Undergraduate Fluid Mechanics"
+      level: "Undergraduate"
+      terms: "Fall 2016 – Spring 2022 (six terms)"
+    - title: "ME 417 Design of Alternative Energy Systems"
+      level: "Undergraduate"
+      terms: "Spring 2021"
+  programs:
+    - title: "TOKEN Lab"
+      kind: "Vertically Integrated Projects (VIP) team"
+      term: "From Spring 2027"
+      link: "https://msu-cmse-courses.github.io/VIP_website/token/"
+    - title: "Spartan Agentic AI Studio"
+      kind: "Non-credit course"
+      term: "2026–2027"
+      link: "https://agentic-spartans.github.io"
 # FOCUS phenomena (Home "What we do") — wall-bounded turbulent flows characterized by these. Kept SEPARATE from applications.
 focusPhenomena:
   - "Pressure gradients"

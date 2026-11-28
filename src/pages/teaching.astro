@@ -1,0 +1,59 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import lab from '../data/lab.yaml';
+
+// Layer-2: render FROM src/data/lab.yaml `teaching` (courses + programs, order as authored).
+type Course = { title: string; level: string; terms: string; note?: string };
+type Program = { title: string; kind: string; term: string; link?: string };
+const courses = (lab.teaching?.courses ?? []) as Course[];
+const programs = (lab.teaching?.programs ?? []) as Program[];
+---
+<BaseLayout active="teaching" title="Teaching — TSM Lab @ MSU">
+    <main id="main">
+      <section class="pad" style="max-width:880px;margin:0 auto;padding:72px 64px 20px;">
+        <h1 class="h1" style="font-family:var(--serif);font-weight:600;font-size:clamp(2.2rem,1.6rem+2.2vw,3rem);line-height:1.05;letter-spacing:-.6px;margin:0;">Teaching</h1>
+      </section>
+
+      <section class="pad" style="max-width:880px;margin:0 auto;padding:28px 64px 20px;">
+        <h2 style="font-family:var(--serif);font-weight:600;font-size:28px;margin:0 0 18px;">Courses</h2>
+        <table style="width:100%;border-collapse:collapse;font-size:15px;">
+          <thead><tr style="text-align:left;font-family:var(--mono);font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--muted);"><th style="padding:8px 12px 8px 0;">Course</th><th class="hide-sm" style="padding:8px 12px;">Level</th><th style="padding:8px 0 8px 12px;">Terms taught</th></tr></thead>
+          <tbody>
+{courses.map((c) => (
+            <tr style="border-top:1px solid var(--line2);vertical-align:top;">
+              <td style="padding:12px 12px 12px 0;color:var(--ink);font-weight:500;">{c.title}<div class="show-sm" style="font-weight:400;font-size:13px;color:var(--muted);margin-top:4px;">{c.level}</div>{c.note && <div style="font-weight:400;font-size:13px;color:var(--muted);margin-top:4px;">{c.note}</div>}</td>
+              <td class="hide-sm" style="padding:12px;color:var(--muted);">{c.level}</td>
+              <td style="padding:12px 0 12px 12px;color:var(--ink2);">{c.terms}</td>
+            </tr>
+))}
+          </tbody>
+        </table>
+      </section>
+
+      <section class="pad" style="max-width:880px;margin:0 auto;padding:28px 64px 80px;">
+        <h2 style="font-family:var(--serif);font-weight:600;font-size:28px;margin:0 0 18px;">Beyond the classroom</h2>
+        <table style="width:100%;border-collapse:collapse;font-size:15px;">
+          <thead><tr style="text-align:left;font-family:var(--mono);font-size:12px;letter-spacing:1px;text-transform:uppercase;color:var(--muted);"><th style="padding:8px 12px 8px 0;">Activity</th><th class="hide-sm" style="padding:8px 12px;">Type</th><th style="padding:8px 0 8px 12px;">Term</th></tr></thead>
+          <tbody>
+{programs.map((item) => (
+            <tr style="border-top:1px solid var(--line2);vertical-align:top;">
+              <td style="padding:12px 12px 12px 0;color:var(--ink);font-weight:500;">{item.link ? <a href={item.link} style="color:var(--accent);text-decoration:underline;text-underline-offset:3px;">{item.title} ↗</a> : item.title}<div class="show-sm" style="font-weight:400;font-size:13px;color:var(--muted);margin-top:4px;">{item.kind}</div></td>
+              <td class="hide-sm" style="padding:12px;color:var(--muted);">{item.kind}</td>
+              <td style="padding:12px 0 12px 12px;color:var(--ink2);">{item.term}</td>
+            </tr>
+))}
+          </tbody>
+        </table>
+      </section>
+    </main>
+</BaseLayout>
+
+<style>
+  @media (max-width:760px){
+    .hide-sm{display:none;}
+  }
+  .show-sm{display:none;}
+  @media (max-width:760px){
+    .show-sm{display:block;}
+  }
+</style>

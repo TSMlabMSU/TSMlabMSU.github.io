@@ -13,6 +13,6 @@ relatedPublications: ["ShenSYP22"]
 license: "CC-BY-4.0"
 date: "2022"
 keywords: ["hyporheic exchange", "bed roughness", "transit time", "DNS", "turbulence"]
-cardLabel: "Dataset · Zenodo"
+cardLabel: "Zenodo"
 relatedPaperLabel: "Quantifying the effects of bed roughness… (WRR, 2022)"
 ---
